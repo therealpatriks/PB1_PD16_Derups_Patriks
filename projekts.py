@@ -1,2 +1,2 @@
-print ("Hello, Git!")
+print("Main zars")
 print("Feature zars aktīvs")
